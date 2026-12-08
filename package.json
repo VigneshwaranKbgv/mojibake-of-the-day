@@ -1,0 +1,9 @@
+{
+  "name": "mojibake-of-the-day",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Daily Reddit game: a message was mangled by the wrong text encoding. Name the culprit and decode it.",
+  "scripts": { "test": "vitest run" },
+  "devDependencies": { "typescript": "^5.6.0", "vitest": "^2.1.0" }
+}
